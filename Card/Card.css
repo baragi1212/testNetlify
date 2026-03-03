@@ -1,0 +1,77 @@
+.card{
+  border: 1px solid gray;
+  border-radius: 15px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  transition: .35s;
+  background: #fff;
+}
+.card:hover{
+  box-shadow: 0 4px 14px black;
+}
+.card-info{
+  flex: 1;
+}
+.card-name{
+  font-weight: 800;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.card-price{
+  color: gray;
+}
+.qty-row{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.qty-btn{
+  width: 30px;
+  height: 30px;
+  background: rgb(214, 213, 213);
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: rgb(63, 63, 63);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .3s;
+}
+/* 수량이 1일때 마이너스 버튼은 disabled 흐리게 만들고 클릭 불가 */
+.qty-btn:hover:not(:disabled){
+  background: rgb(0, 132, 255);
+  color: white;
+}
+.qty-btn:disabled{
+  color: lightblue;
+  cursor: not-allowed;
+  background: rgba(207, 207, 207, 0.664);
+}
+.qty-value{
+  font-size: 15px;
+  font-weight: bold;
+  min-width: 22px;
+  text-align: center;
+}
+.card-total{
+  font-size: 15px;
+  font-weight: 800;
+  color: black;
+  min-width: 100px;
+  text-align: center;
+}
+.delete-btn{
+  cursor: pointer;
+  border: none;
+  font-size: 30px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: .3s;
+}
+.delete-btn:hover{
+  color: red;
+}
